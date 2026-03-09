@@ -9,8 +9,12 @@ Fleet Management & Vehicle Rental Platform
 <img src="https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite&logoColor=white"/>
 <img src="https://img.shields.io/badge/TailwindCSS-3.4.17-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-2.91.0-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-Deploy-000000?style=flat-square&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cloudflare-CDN-F38020?style=flat-square&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/Zoho-Mail-C8202B?style=flat-square&logo=zoho&logoColor=white"/>
+<img src="https://img.shields.io/badge/EmailJS-Notifications-FFB300?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vercel%20Blob-Storage-000000?style=flat-square&logo=vercel&logoColor=white"/>
 
 <br><br>
 
@@ -35,7 +39,6 @@ Fleet Management & Vehicle Rental Platform
 <br><br>
 
 <img width="990" height="956" alt="image" src="https://github.com/user-attachments/assets/76cf0bcd-538b-4e40-b04b-f5712d1f2cef" />
-
 
 </div>
 
@@ -98,6 +101,8 @@ La plataforma permite <strong>gestión dinámica de contenido</strong>, permitie
 <li><strong>Seguridad:</strong> Row Level Security</li>
 <li><strong>Storage:</strong> Vercel Blob Storage</li>
 <li><strong>Email:</strong> EmailJS</li>
+<li><strong>CDN:</strong> Cloudflare</li>
+<li><strong>Mail Provider:</strong> Zoho Mail</li>
 </ul>
 
 <hr>
@@ -127,6 +132,18 @@ VITE_BLOB_READ_WRITE_TOKEN=tu_token
 <pre><code>
 npm run dev
 </code></pre>
+
+<hr>
+
+<h3>Acceso al Código</h3>
+
+<p>
+El código fuente de esta plataforma es <strong>privado</strong> y forma parte de una solución desarrollada para uso comercial.
+</p>
+
+<p>
+Este repositorio se utiliza únicamente con fines de <strong>demostración técnica y portafolio</strong>.
+</p>
 
 <hr>
 
@@ -160,7 +177,6 @@ The platform provides <strong>dynamic content management</strong>, allowing admi
 
 <hr>
 
-
 <h3>Installation</h3>
 
 <pre><code>
@@ -183,9 +199,15 @@ npm run dev
 
 <hr>
 
-<h3>License</h3>
+<h3>Source Code</h3>
 
-<p>MIT License</p>
+<p>
+The source code of this platform is <strong>private</strong> as it is part of a commercial project.
+</p>
+
+<p>
+This repository is shared only for <strong>technical demonstration and portfolio purposes</strong>.
+</p>
 
 <hr>
 
