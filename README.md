@@ -1,337 +1,198 @@
-# Marmut Rent a Car
+<h1 align="center">Marmut Rent a Car</h1>
+
+<p align="center">
+Fleet Management & Vehicle Rental Platform
+</p>
 
 <div align="center">
 
-![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-3.4.17-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-2.91.0-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?style=flat-square&logo=vercel&logoColor=white)
+<img src="https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/TailwindCSS-3.4.17-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-2.91.0-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-Deploy-000000?style=flat-square&logo=vercel&logoColor=white"/>
 
-### https://www.marmut.cl
+<br><br>
+
+<a href="https://www.marmut.cl"><strong>www.marmut.cl</strong></a>
 
 </div>
 
----
+<br>
+
+<div align="center">
+<a href="#espanol">Español</a> • <a href="#english">English</a>
+</div>
+
+<hr>
+
+<h2 align="center">Platform Preview</h2>
 
 <div align="center">
 
-[Español](#español) | [English](#english)
+<img src="https://github.com/user-attachments/assets/f2091cb3-5358-4959-974b-985f0063cc28" width="900"/>
+
+<br><br>
+
+<img width="990" height="956" alt="image" src="https://github.com/user-attachments/assets/76cf0bcd-538b-4e40-b04b-f5712d1f2cef" />
+
 
 </div>
 
----
+<hr>
 
-# Español
+<h2 id="espanol">Español</h2>
 
-## Vista previa
+<h3>Descripción</h3>
 
-<div align="center">
+<p>
+<strong>Marmut Rent a Car</strong> es una plataforma full-stack diseñada para la gestión de flotas y reservas de vehículos.
+</p>
 
-### Sección de Flota / Fleet Section
+<p>
+El sistema digitaliza completamente el proceso de arriendo, incluyendo visualización de vehículos, sistema de reservas, cálculo automático de precios y notificaciones por correo electrónico.
+</p>
 
-<img src="https://github.com/user-attachments/assets/f2091cb3-5358-4959-974b-985f0063cc28" width="1000"/>
+<p>
+La plataforma permite <strong>gestión dinámica de contenido</strong>, permitiendo modificar vehículos, imágenes y textos desde un panel administrativo sin necesidad de modificar el código.
+</p>
 
-### Motor de Reservas / Booking Engine
+<hr>
 
-<img src="https://github.com/user-attachments/assets/b66b7b45-0823-478a-a1ef-2a0cd3ed9c8b" width="500"/>
+<h3>Características principales</h3>
 
-</div>
+<h4>Panel Administrativo</h4>
 
----
+<ul>
+<li>CRUD completo de vehículos</li>
+<li>Gestión de imágenes mediante Vercel Blob Storage</li>
+<li>Actualización dinámica del contenido</li>
+<li>Rutas protegidas mediante <code>ProtectedRoute</code></li>
+<li>Autenticación centralizada</li>
+</ul>
 
-## Descripción
+<h4>Sistema de Reservas</h4>
 
-**Marmut Rent a Car** es una plataforma full-stack diseñada para la gestión de flota y reservas de vehículos.
+<ul>
+<li>Cálculo automático de días de arriendo</li>
+<li>Subtotal y cálculo de IVA (19%)</li>
+<li>Total final en CLP</li>
+<li>Validación de fechas y formularios</li>
+</ul>
 
-El sistema permite digitalizar completamente el proceso de arriendo, desde la visualización de vehículos hasta la gestión de reservas y comunicación automática con los clientes.
+<h4>Notificaciones</h4>
 
-Uno de los aspectos principales del sistema es su gestión dinámica de contenidos, que permite actualizar vehículos, imágenes y textos desde un panel administrativo privado sin modificar el código.
+<ul>
+<li>Confirmación automática al cliente</li>
+<li>Notificación inmediata al administrador mediante EmailJS</li>
+</ul>
 
-### Nota de desarrollo
+<hr>
 
-Este repositorio corresponde a la versión consolidada y optimizada del proyecto.
+<h3>Arquitectura</h3>
 
-Se realizó una refactorización completa de la arquitectura para implementar:
+<ul>
+<li><strong>Frontend:</strong> React 19 + Vite</li>
+<li><strong>UI:</strong> Tailwind CSS</li>
+<li><strong>Backend:</strong> Supabase (PostgreSQL)</li>
+<li><strong>Seguridad:</strong> Row Level Security</li>
+<li><strong>Storage:</strong> Vercel Blob Storage</li>
+<li><strong>Email:</strong> EmailJS</li>
+</ul>
 
-* Manejo eficiente de estado global
-* Eliminación de deuda técnica
-* Sistema avanzado de seguridad basado en fingerprinting de dispositivo
+<hr>
 
-El historial de commits fue limpiado para mantener una base estable lista para producción.
+<h3>Instalación</h3>
 
----
+<h4>Clonar repositorio</h4>
 
-## Funcionalidades
-
-### Panel Administrativo (/admin)
-
-El sistema incluye una interfaz privada para la gestión completa de la plataforma.
-
-**Gestión de flota**
-
-* CRUD completo de vehículos
-* Gestión de imágenes mediante Vercel Blob Storage
-* Actualización dinámica sin necesidad de redeploy
-
-**Gestión de contenidos**
-
-Editor que permite modificar en tiempo real:
-
-* Hero
-* Estadísticas
-* Flota
-* Footer
-
-**Seguridad**
-
-* Rutas protegidas mediante HOC `ProtectedRoute`
-* Autenticación centralizada mediante contraseña
-
----
-
-### Sistema de reservas
-
-El sistema incluye un motor de reservas con cálculo dinámico de precios y validaciones.
-
-**Cálculo automático**
-
-* Días de arriendo
-* Subtotal
-* IVA (19%)
-* Total final en CLP
-
-**Validaciones**
-
-* Solo fechas futuras
-* Validación lógica entre retiro y devolución
-* Validación estricta de formularios
-
-**Notificaciones por email**
-
-Integración con EmailJS para:
-
-* Confirmación automática al cliente
-* Notificación inmediata al administrador
-
----
-
-### Seguridad y rendimiento
-
-**Seguridad**
-
-* Rate limiting para prevenir spam
-* Fingerprinting para identificación técnica de dispositivos
-
-**Optimización**
-
-* CDN para imágenes
-* Animaciones optimizadas con Framer Motion
-
----
-
-## Arquitectura y stack tecnológico
-
-El sistema utiliza el Provider Pattern de React para centralizar la lógica de negocio y mantener un flujo consistente de datos entre Supabase y la interfaz.
-
-### Frontend
-
-* React 19
-* Vite
-
-### Estilos
-
-* Tailwind CSS
-
-### Backend
-
-* Supabase (PostgreSQL)
-* Row Level Security (RLS)
-
-### Storage
-
-* Vercel Blob Storage
-
-### Email transaccional
-
-* EmailJS
-
----
-
-## Instalación
-
-### Clonar repositorio
-
-```bash
+<pre><code>
 git clone https://github.com/Voyapescar/marmut-rent.git
 cd marmut-rent
 npm install
-```
+</code></pre>
 
-### Variables de entorno
+<h4>Variables de entorno</h4>
 
-Crear un archivo `.env`
-
-```env
+<pre><code>
 VITE_SUPABASE_URL=tu_url
 VITE_SUPABASE_ANON_KEY=tu_clave
 VITE_EMAILJS_SERVICE_ID=tu_service
 VITE_ADMIN_PASSWORD=tu_password
 VITE_BLOB_READ_WRITE_TOKEN=tu_token
-```
+</code></pre>
 
-### Ejecutar en desarrollo
+<h4>Ejecutar en desarrollo</h4>
 
-```bash
+<pre><code>
 npm run dev
-```
+</code></pre>
 
----
+<hr>
 
-# English
+<h2 id="english">English</h2>
 
-## Overview
+<h3>Overview</h3>
 
-**Marmut Rent a Car** is a full-stack platform designed for vehicle fleet management and rental reservations.
+<p>
+<strong>Marmut Rent a Car</strong> is a full-stack platform designed for vehicle fleet management and rental reservations.
+</p>
 
-The system digitizes the entire rental workflow, from vehicle presentation to booking management and automated communication with customers.
+<p>
+The system digitizes the entire rental workflow, including fleet presentation, booking engine, automated pricing calculation and email notifications.
+</p>
 
-A key aspect of the platform is its dynamic content management, allowing administrators to update vehicles, images and website content through a private admin panel without modifying the codebase.
+<p>
+The platform provides <strong>dynamic content management</strong>, allowing administrators to update vehicles and website content without modifying the codebase.
+</p>
 
-### Development note
+<hr>
 
-This repository represents the consolidated and optimized version of the project.
+<h3>Key Features</h3>
 
-A complete architectural refactor was performed to implement:
+<ul>
+<li>Vehicle fleet management</li>
+<li>Dynamic booking engine</li>
+<li>Automated price calculation</li>
+<li>Email notifications</li>
+<li>Secure admin dashboard</li>
+</ul>
 
-* Efficient global state management
-* Technical debt removal
-* Advanced device fingerprinting security system
+<hr>
 
-The commit history was cleaned to provide a stable production-ready codebase.
 
----
+<h3>Installation</h3>
 
-## Features
-
-### Administrative panel (/admin)
-
-The system includes a private administrative interface for managing the entire platform.
-
-**Fleet management**
-
-* Full CRUD operations for vehicles
-* Image management via Vercel Blob Storage
-* Dynamic updates without redeployment
-
-**Content management**
-
-Real-time editor for:
-
-* Hero section
-* Statistics
-* Fleet section
-* Footer
-
-**Security**
-
-* Protected routes using `ProtectedRoute`
-* Centralized password authentication
-
----
-
-### Reservation system
-
-The reservation engine calculates rental costs dynamically and validates booking data.
-
-**Pricing calculation**
-
-* Rental days calculation
-* Subtotal generation
-* VAT calculation (19%)
-* Final total displayed in CLP
-
-**Validation**
-
-* Only future dates allowed
-* Logical validation between pickup and return
-* Strict form validation
-
-**Email notifications**
-
-Handled via EmailJS:
-
-* Automatic confirmation sent to the customer
-* Immediate notification sent to the administrator
-
----
-
-## Architecture and tech stack
-
-The application follows a React Provider Pattern architecture to centralize business logic and maintain a consistent data flow between Supabase and the user interface.
-
-### Frontend
-
-* React 19
-* Vite
-
-### Styling
-
-* Tailwind CSS
-
-### Backend
-
-* Supabase (PostgreSQL)
-* Row Level Security (RLS)
-
-### Storage
-
-* Vercel Blob Storage
-
-### Transactional email
-
-* EmailJS
-
----
-
-## Installation
-
-### Clone repository
-
-```bash
+<pre><code>
 git clone https://github.com/Voyapescar/marmut-rent.git
 cd marmut-rent
 npm install
-```
+</code></pre>
 
-### Environment variables
-
-Create a `.env` file
-
-```env
+<pre><code>
 VITE_SUPABASE_URL=your_url
 VITE_SUPABASE_ANON_KEY=your_key
 VITE_EMAILJS_SERVICE_ID=your_service
 VITE_ADMIN_PASSWORD=your_password
 VITE_BLOB_READ_WRITE_TOKEN=your_token
-```
+</code></pre>
 
-### Run development server
-
-```bash
+<pre><code>
 npm run dev
-```
+</code></pre>
 
----
+<hr>
 
-## License
+<h3>License</h3>
 
-MIT License
+<p>MIT License</p>
 
----
+<hr>
 
-## Author
+<h3>Author</h3>
 
-Cristóbal Valencia  
-Software Developer  
+<p>
+Cristóbal Valencia<br>
+Software Developer<br>
 Chile
+</p>
